@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DialogueExpressionResource" format=3 uid="uid://cagkn1a6q6de8"]
+
+[ext_resource type="Script" uid="uid://6d4giv6vl75l" path="res://scripts/custom resources/expression dialogue resource.gd" id="1_30pi7"]
+[ext_resource type="SpriteFrames" uid="uid://dd2bumklfbbly" path="res://resource/spriteframes/placeholder test/stickman/stickman question.tres" id="2_wwi4m"]
+
+[resource]
+script = ExtResource("1_30pi7")
+expression_name = "questioning"
+sprite_frames = ExtResource("2_wwi4m")
+metadata/_custom_type_script = "uid://6d4giv6vl75l"

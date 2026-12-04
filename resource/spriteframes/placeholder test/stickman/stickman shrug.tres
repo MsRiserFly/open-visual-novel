@@ -1,0 +1,22 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dtmepsqsdlnlr"]
+
+[ext_resource type="Texture2D" uid="uid://b4v684a0pt80w" path="res://assets/placeholders/stickman test/stickman shrug/stickman shrug0000.png" id="1_x54cd"]
+[ext_resource type="Texture2D" uid="uid://cd6u5nkw6olgf" path="res://assets/placeholders/stickman test/stickman shrug/stickman shrug0001.png" id="2_adx1y"]
+[ext_resource type="Texture2D" uid="uid://r0vb4agjmr64" path="res://assets/placeholders/stickman test/stickman shrug/stickman shrug0002.png" id="3_48fxn"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_x54cd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_adx1y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_48fxn")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.0
+}]

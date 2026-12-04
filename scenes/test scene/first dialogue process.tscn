@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://chxqadrupl6l1"]
+
+[ext_resource type="Script" uid="uid://cy44vknxwbaa6" path="res://scripts/custom classes/Dialogue_processer.gd" id="1_668us"]
+[ext_resource type="Resource" uid="uid://br7f53xpxj6ng" path="res://resource/list of list of dialogue/main dialogue 1.tres" id="2_bjy74"]
+
+[node name="Node2D" type="Node2D" unique_id=9101298]
+script = ExtResource("1_668us")
+dialogue_list_holder = ExtResource("2_bjy74")
+
+[node name="speaker" type="Label" parent="." unique_id=1402128696]
+offset_left = 154.0
+offset_top = 438.0
+offset_right = 216.0
+offset_bottom = 461.0
+text = "speaker"
+
+[node name="text" type="Label" parent="." unique_id=1590030828]
+offset_left = 155.0
+offset_top = 492.0
+offset_right = 195.0
+offset_bottom = 515.0
+text = "text"
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=971774542]
+position = Vector2(386, 185)
+scale = Vector2(6.015625, 2.875)

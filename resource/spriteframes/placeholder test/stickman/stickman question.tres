@@ -1,0 +1,22 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dd2bumklfbbly"]
+
+[ext_resource type="Texture2D" uid="uid://ce6sat0u1k8sa" path="res://assets/placeholders/stickman test/stickman questioning/stickman questioning0000.png" id="1_8xb5k"]
+[ext_resource type="Texture2D" uid="uid://d3lgod4v1ku24" path="res://assets/placeholders/stickman test/stickman questioning/stickman questioning0001.png" id="2_iyyed"]
+[ext_resource type="Texture2D" uid="uid://cup41gedt54s5" path="res://assets/placeholders/stickman test/stickman questioning/stickman questioning0002.png" id="3_dot2k"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8xb5k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_iyyed")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dot2k")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.0
+}]

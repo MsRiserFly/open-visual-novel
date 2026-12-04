@@ -1,0 +1,60 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://x0m8aq6vmmif"]
+
+[ext_resource type="Texture2D" uid="uid://cg1owi8gjo4b3" path="res://assets/placeholders/stickman test/stickman idle/stickman idle0000.png" id="1_trsrf"]
+[ext_resource type="Texture2D" uid="uid://bcojpthe7ieaj" path="res://assets/placeholders/stickman test/stickman idle/stickman idle0001.png" id="2_6nll8"]
+[ext_resource type="Texture2D" uid="uid://c6kqyyecpmnw3" path="res://assets/placeholders/stickman test/stickman idle/stickman idle0002.png" id="3_051g0"]
+[ext_resource type="Texture2D" uid="uid://f6igyhqq4aev" path="res://assets/placeholders/stickman test/stickman idle/stickman idle0003.png" id="4_v2ccd"]
+[ext_resource type="Texture2D" uid="uid://ce6sat0u1k8sa" path="res://assets/placeholders/stickman test/stickman questioning/stickman questioning0000.png" id="5_xjfp5"]
+[ext_resource type="Texture2D" uid="uid://d3lgod4v1ku24" path="res://assets/placeholders/stickman test/stickman questioning/stickman questioning0001.png" id="6_7hri0"]
+[ext_resource type="Texture2D" uid="uid://cup41gedt54s5" path="res://assets/placeholders/stickman test/stickman questioning/stickman questioning0002.png" id="7_6cebh"]
+[ext_resource type="Texture2D" uid="uid://b4v684a0pt80w" path="res://assets/placeholders/stickman test/stickman shrug/stickman shrug0000.png" id="8_017h5"]
+[ext_resource type="Texture2D" uid="uid://cd6u5nkw6olgf" path="res://assets/placeholders/stickman test/stickman shrug/stickman shrug0001.png" id="9_5w5wt"]
+[ext_resource type="Texture2D" uid="uid://r0vb4agjmr64" path="res://assets/placeholders/stickman test/stickman shrug/stickman shrug0002.png" id="10_7rcwg"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_trsrf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_6nll8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_051g0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_v2ccd")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_xjfp5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7hri0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_6cebh")
+}],
+"loop": 1,
+"name": &"question",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_017h5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5w5wt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_7rcwg")
+}],
+"loop": 1,
+"name": &"shrug",
+"speed": 1.0
+}]

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Speaker_Name" format=3 uid="uid://0n2tupyud2eg"]
+
+[ext_resource type="Script" uid="uid://6d4giv6vl75l" path="res://scripts/custom resources/expression dialogue resource.gd" id="1_52enb"]
+[ext_resource type="SpriteFrames" uid="uid://djyclr5cb2x8d" path="res://resource/spriteframes/placeholder test/stickman/stickman idle.tres" id="2_2udef"]
+[ext_resource type="Script" uid="uid://clykx2buqm081" path="res://scripts/custom resources/speaker name.gd" id="2_n1cu0"]
+
+[sub_resource type="Resource" id="Resource_o0d3x"]
+script = ExtResource("1_52enb")
+expression_name = "idle"
+sprite_frames = ExtResource("2_2udef")
+metadata/_custom_type_script = "uid://6d4giv6vl75l"
+
+[resource]
+script = ExtResource("2_n1cu0")
+speaker_name = "character 2"
+expressions = Array[ExtResource("1_52enb")]([SubResource("Resource_o0d3x")])
+metadata/_custom_type_script = "uid://clykx2buqm081"

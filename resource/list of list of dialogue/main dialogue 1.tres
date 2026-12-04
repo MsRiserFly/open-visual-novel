@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Dialogue_list_holder" format=3 uid="uid://br7f53xpxj6ng"]
+
+[ext_resource type="Resource" uid="uid://d1i4pctbfnlxx" path="res://resource/list of dialogue/dialogue array 1.tres" id="1_ea2wu"]
+[ext_resource type="Script" uid="uid://dq4mtm5hleh73" path="res://scripts/custom resources/dialogue list holder.gd" id="2_xaeqp"]
+
+[resource]
+script = ExtResource("2_xaeqp")
+Dialogue_list = ExtResource("1_ea2wu")
+metadata/_custom_type_script = "uid://dq4mtm5hleh73"

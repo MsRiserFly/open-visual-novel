@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="DialogueExpressionResource" format=3 uid="uid://r1qj6rr55ru"]
+
+[ext_resource type="Script" uid="uid://6d4giv6vl75l" path="res://scripts/custom resources/expression dialogue resource.gd" id="1_184df"]
+[ext_resource type="SpriteFrames" uid="uid://dtmepsqsdlnlr" path="res://resource/spriteframes/placeholder test/stickman/stickman shrug.tres" id="2_5irk0"]
+
+[resource]
+script = ExtResource("1_184df")
+expression_name = "shrug"
+sprite_frames = ExtResource("2_5irk0")
+metadata/_custom_type_script = "uid://6d4giv6vl75l"

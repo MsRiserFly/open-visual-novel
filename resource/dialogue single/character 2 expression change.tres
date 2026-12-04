@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Dialogue_single" format=3 uid="uid://dfuqonhybyw4a"]
+
+[ext_resource type="Script" uid="uid://cun8qopqbg12h" path="res://scripts/custom resources/dialogue_text.gd" id="1_bgl8w"]
+[ext_resource type="Script" uid="uid://ce0ba02hkjqh5" path="res://scripts/custom resources/single dialogue.gd" id="1_gukn4"]
+[ext_resource type="Resource" uid="uid://0n2tupyud2eg" path="res://resource/speaker name/test/character 2.tres" id="2_o1hh4"]
+
+[sub_resource type="Resource" id="Resource_idadw"]
+script = ExtResource("1_bgl8w")
+dialogue_text = "gungam"
+metadata/_custom_type_script = "uid://cun8qopqbg12h"
+
+[resource]
+script = ExtResource("1_gukn4")
+Speaker_name = ExtResource("2_o1hh4")
+Dialogue_text = SubResource("Resource_idadw")
+expression = "idle"
+metadata/_custom_type_script = "uid://ce0ba02hkjqh5"

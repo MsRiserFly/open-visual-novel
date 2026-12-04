@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Speaker_Name" format=3 uid="uid://cmkiqq6b36bxm"]
+
+[ext_resource type="Script" uid="uid://clykx2buqm081" path="res://scripts/custom resources/speaker name.gd" id="1_cct83"]
+[ext_resource type="Script" uid="uid://6d4giv6vl75l" path="res://scripts/custom resources/expression dialogue resource.gd" id="1_k15rx"]
+[ext_resource type="Resource" uid="uid://r1qj6rr55ru" path="res://resource/expression/placeholder test/stickman/stickman shrug.tres" id="2_1e1v5"]
+[ext_resource type="Resource" uid="uid://cagkn1a6q6de8" path="res://resource/expression/placeholder test/stickman/stickman questioning.tres" id="3_7m3n2"]
+
+[resource]
+script = ExtResource("1_cct83")
+speaker_name = "Character 1"
+expressions = Array[ExtResource("1_k15rx")]([ExtResource("2_1e1v5"), ExtResource("3_7m3n2")])
+metadata/_custom_type_script = "uid://clykx2buqm081"

@@ -1,0 +1,48 @@
+[gd_resource type="Resource" script_class="Dialogue_Array" format=3 uid="uid://d1i4pctbfnlxx"]
+
+[ext_resource type="Script" uid="uid://ce0ba02hkjqh5" path="res://scripts/custom resources/single dialogue.gd" id="1_7ucnx"]
+[ext_resource type="Resource" uid="uid://me5mk8ji4fgu" path="res://resource/dialogue single/character 1 says ow.tres" id="2_culga"]
+[ext_resource type="Script" uid="uid://cun8qopqbg12h" path="res://scripts/custom resources/dialogue_text.gd" id="3_fpnd5"]
+[ext_resource type="Script" uid="uid://bw8igyhsss4e2" path="res://scripts/custom resources/array of dialogue.gd" id="3_iclql"]
+[ext_resource type="Resource" uid="uid://cmkiqq6b36bxm" path="res://resource/speaker name/test/character test 1.tres" id="4_md4cm"]
+[ext_resource type="Resource" uid="uid://0n2tupyud2eg" path="res://resource/speaker name/test/character 2.tres" id="5_md4cm"]
+[ext_resource type="Resource" uid="uid://dfuqonhybyw4a" path="res://resource/dialogue single/character 2 expression change.tres" id="6_xx8kc"]
+
+[sub_resource type="Resource" id="Resource_jueug"]
+script = ExtResource("3_fpnd5")
+dialogue_text = "I said the n word"
+metadata/_custom_type_script = "uid://cun8qopqbg12h"
+
+[sub_resource type="Resource" id="Resource_bjy74"]
+script = ExtResource("1_7ucnx")
+Speaker_name = ExtResource("4_md4cm")
+Dialogue_text = SubResource("Resource_jueug")
+metadata/_custom_type_script = "uid://ce0ba02hkjqh5"
+
+[sub_resource type="Resource" id="Resource_rshvu"]
+script = ExtResource("3_fpnd5")
+dialogue_text = "no don't say it"
+metadata/_custom_type_script = "uid://cun8qopqbg12h"
+
+[sub_resource type="Resource" id="Resource_ml4bd"]
+script = ExtResource("1_7ucnx")
+Speaker_name = ExtResource("5_md4cm")
+Dialogue_text = SubResource("Resource_rshvu")
+metadata/_custom_type_script = "uid://ce0ba02hkjqh5"
+
+[sub_resource type="Resource" id="Resource_fdoat"]
+script = ExtResource("3_fpnd5")
+dialogue_text = "too late haha"
+metadata/_custom_type_script = "uid://cun8qopqbg12h"
+
+[sub_resource type="Resource" id="Resource_x6ltf"]
+script = ExtResource("1_7ucnx")
+Speaker_name = ExtResource("4_md4cm")
+Dialogue_text = SubResource("Resource_fdoat")
+expression = "shrug"
+metadata/_custom_type_script = "uid://ce0ba02hkjqh5"
+
+[resource]
+script = ExtResource("3_iclql")
+List_of_dialogues = Array[ExtResource("1_7ucnx")]([ExtResource("2_culga"), SubResource("Resource_bjy74"), SubResource("Resource_ml4bd"), SubResource("Resource_x6ltf"), ExtResource("6_xx8kc")])
+metadata/_custom_type_script = "uid://bw8igyhsss4e2"

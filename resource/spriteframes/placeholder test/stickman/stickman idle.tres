@@ -1,0 +1,26 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://djyclr5cb2x8d"]
+
+[ext_resource type="Texture2D" uid="uid://cg1owi8gjo4b3" path="res://assets/placeholders/stickman test/stickman idle/stickman idle0000.png" id="1_axikc"]
+[ext_resource type="Texture2D" uid="uid://bcojpthe7ieaj" path="res://assets/placeholders/stickman test/stickman idle/stickman idle0001.png" id="2_6lhre"]
+[ext_resource type="Texture2D" uid="uid://c6kqyyecpmnw3" path="res://assets/placeholders/stickman test/stickman idle/stickman idle0002.png" id="3_djd3d"]
+[ext_resource type="Texture2D" uid="uid://f6igyhqq4aev" path="res://assets/placeholders/stickman test/stickman idle/stickman idle0003.png" id="4_c8aii"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_axikc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_6lhre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_djd3d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_c8aii")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 1.0
+}]

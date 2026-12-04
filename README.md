@@ -1,6 +1,5 @@
-# open-visual-novel
-## a frame work to make visual novel inside godot without complex programming
-### using resources
+# Open Visual Novel Godot 4
+### a frame work to make visual novel inside godot without complex programming using resources
 
 ## No AI/Super Inteligence  
 ### this project encourages to not use ai as much as possible unless for researching and learning new ways of code
